@@ -1,8 +1,8 @@
 {
-  "id": "e9bd5f95-07c1-49e7-aa50-e3b863c9ce7a",
+  "id": "180843e4-fa69-4f54-8f76-20474df20bc1",
   "name": "Astro",
-  "createdAtMillis": 1797181192305,
-  "updatedAtMillis": 1797181192305,
+  "createdAtMillis": 1797184942564,
+  "updatedAtMillis": 1797184942564,
   "config": {
     "astroForecastTime": "22:00",
     "astroUseCurrentTime": true,
@@ -340,6 +340,38 @@
           "textGlowRadius": 8.0,
           "xPercent": 10.278053,
           "yPercent": 93.79345
+        },
+        "visible": true
+      },
+      {
+        "instanceId": "0194d42f-ad97-4e4a-bcf2-4a9f2e3a9912",
+        "config": {
+          "anchorPoint": "CENTER",
+          "backgroundBorderWidthDp": 1.5,
+          "backgroundColorHex": "#00000000",
+          "backgroundCornerRadiusDp": 8.0,
+          "backgroundPaddingDp": 6.0,
+          "borderColorHex": "#00000000",
+          "colorHex": "#A5B4FC",
+          "fontType": "MONOSPACE",
+          "googleFontStyle": "regular",
+          "id": "TWILIGHT",
+          "isVisible": true,
+          "name": "Crepúsculo",
+          "scale": 1.1863456,
+          "showTwilightEvening": true,
+          "showTwilightLabels": false,
+          "showTwilightMorning": true,
+          "showTwilightStarIcon": true,
+          "textGlowColorHex": "#FFFFFFFF",
+          "textGlowEnabled": false,
+          "textGlowIntensity": 0.8,
+          "textGlowRadius": 8.0,
+          "twilightIconScalePercent": 100,
+          "twilightSpacingPercent": 35,
+          "twilightType": "ASTRONOMICAL",
+          "xPercent": 50.148956,
+          "yPercent": 59.930485
         },
         "visible": true
       }
