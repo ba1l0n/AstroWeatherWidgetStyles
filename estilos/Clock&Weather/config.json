@@ -1,0 +1,73 @@
+{
+  "astroForecastTime": "22:00",
+  "astroUseCurrentTime": false,
+  "elementStack": [
+    {
+      "instanceId": "3f68c30e-7c23-4ed7-9629-f36d4765881e",
+      "config": {
+        "anchorPoint": "CENTER",
+        "backgroundBorderWidthDp": 1.5,
+        "backgroundColorHex": "#00000000",
+        "backgroundCornerRadiusDp": 8.0,
+        "backgroundPaddingDp": 6.0,
+        "borderColorHex": "#00000000",
+        "colorHex": "#FFF8FAFC",
+        "fontType": "GOOGLE_FONT",
+        "googleFontFamily": "Noto Sans Display",
+        "googleFontStyle": "900",
+        "id": "TIME",
+        "isVisible": true,
+        "name": "Hora y Minutos",
+        "scale": 2.4,
+        "textGlowColorHex": "#EE0F172A",
+        "textGlowEnabled": true,
+        "textGlowIntensity": 1.0,
+        "textGlowRadius": 6.947865,
+        "timeAmPmScalePercent": 100,
+        "timeAmPmSpacingPercent": 12,
+        "timeFormat12Hour": false,
+        "xPercent": 50.79444,
+        "yPercent": 50.79444
+      },
+      "visible": true
+    },
+    {
+      "instanceId": "ca09eced-3c73-4139-b669-3d742d87cc79",
+      "config": {
+        "anchorPoint": "CENTER",
+        "backgroundBorderWidthDp": 1.5,
+        "backgroundColorHex": "#00000000",
+        "backgroundCornerRadiusDp": 8.0,
+        "backgroundPaddingDp": 6.0,
+        "borderColorHex": "#00000000",
+        "colorHex": "#38BDF8",
+        "fontType": "SANS_SERIF",
+        "googleFontStyle": "regular",
+        "id": "TODAY_WEATHER_ICON",
+        "isVisible": true,
+        "name": "Icono Clima Hoy",
+        "scale": 6.0232873,
+        "textGlowColorHex": "#FFFFFFFF",
+        "textGlowEnabled": false,
+        "textGlowIntensity": 0.8,
+        "textGlowRadius": 8.0,
+        "xPercent": 50.99305,
+        "yPercent": 50.297916
+      },
+      "visible": true
+    }
+  ],
+  "elementStackConfigured": true,
+  "iconStyleId": "Real",
+  "panel": {
+    "backgroundColorHex": "#000F172A",
+    "borderColorHex": "#00FFFFFF",
+    "borderWidthDp": 0.0,
+    "cornerRadiusDp": 18.0,
+    "gridHeight": 3,
+    "gridWidth": 5
+  },
+  "weatherMoonFixedPhase": 50,
+  "weatherMoonUsesCurrentPhase": true,
+  "formatVersion": 1
+}
