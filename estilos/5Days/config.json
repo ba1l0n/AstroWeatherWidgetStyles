@@ -173,42 +173,6 @@
       "visible": true
     },
     {
-      "instanceId": "ce18359c-d06c-4fc0-9ab5-ee0063163902",
-      "config": {
-        "anchorPoint": "CENTER_LEFT",
-        "backgroundBorderWidthDp": 1.5,
-        "backgroundColorHex": "#00000000",
-        "backgroundCornerRadiusDp": 8.0,
-        "backgroundPaddingDp": 6.0,
-        "borderColorHex": "#00000000",
-        "colorHex": "#38BDF8",
-        "elementIconTextGap": 1.0,
-        "elementTextSide": "RIGHT",
-        "fontType": "SANS_SERIF",
-        "googleFontStyle": "regular",
-        "hideWhenZeroPrecipProbability": true,
-        "iconScale": 1.0,
-        "id": "PRECIPITATION",
-        "isVisible": true,
-        "name": "Precipitaciones",
-        "precipitationLayout": "HORIZONTAL",
-        "precipitationSpacing": 0.6,
-        "scale": 0.85,
-        "secondaryColorHex": "#38BDF8",
-        "showElementIcon": false,
-        "showLabel": false,
-        "showPrecipitationAmount": false,
-        "showPrecipitationProb": true,
-        "textGlowColorHex": "#FFFFFFFF",
-        "textGlowEnabled": false,
-        "textGlowIntensity": 0.8,
-        "textGlowRadius": 8.0,
-        "xPercent": 14.846078,
-        "yPercent": 86.24628
-      },
-      "visible": true
-    },
-    {
       "instanceId": "20732a93-d8c9-48f0-a9b8-ddd0142f5818",
       "config": {
         "anchorPoint": "CENTER",
