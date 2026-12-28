@@ -582,7 +582,7 @@
   "elementStackConfigured": true,
   "iconStyleId": "Real",
   "panel": {
-    "backgroundColorHex": "#000F172A",
+    "backgroundColorHex": "#FF000000",
     "borderColorHex": "#80000000",
     "borderWidthDp": 2.0,
     "cornerRadiusDp": 18.0,
